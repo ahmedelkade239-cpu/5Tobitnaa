@@ -73,7 +73,7 @@ nav button{flex:1;background:none;border:0;color:var(--ink);font:.8rem Tajawal,s
 </nav>
 <script>
 // ===== عدّل البيانات من هنا =====
-const INFO={groom:"AHMED",bride:"MARIAM",date:"2027-02-01T19:00",place:"قاعة الأفراح، كوم أمبو، أسوان",mapQuery:"كوم أمبو أسوان",whatsapp:""};
+const INFO={groom:"AHMED",bride:"Mona",date:"2027-02-01T19:00",place:"قاعة الأفراح، كوم أمبو، أسوان",mapQuery:"كوم أمبو أسوان",whatsapp:""};
 // whatsapp: الرقم بكود الدولة من غير + (مثال 2010xxxxxxxx)
 const $=id=>document.getElementById(id),D=new Date(INFO.date),f=o=>D.toLocaleDateString('ar-EG',o),n=x=>x.toLocaleString('ar-EG',{useGrouping:false});
 const time=D.toLocaleTimeString('ar-EG',{hour:'numeric',minute:'2-digit'});
@@ -89,7 +89,7 @@ $('cal').innerHTML=c;
 function tick(){let s=Math.max(0,(D-Date.now())/1000|0);$('count').innerHTML=[[s/86400,'يوم'],[s/3600%24,'ساعة'],[s/60%60,'دقيقة'],[s%60,'ثانية']].map(([v,l])=>`<div><b>${n(Math.floor(v))}</b>${l}</div>`).join('')}
 tick();setInterval(tick,1000);
 for(let i=0;i<70;i++){const e=document.createElement('i'),s=20+Math.random()*34,side=i%2?'left':'right';e.className='fl';e.style.cssText=`width:${s}px;height:${s}px;${side}:${Math.random()*16-4}%;bottom:${Math.random()**2*75-3}%`;$('hero').append(e)}
-$('hero').onclick=()=>$('hero').classList.add('open');
+$('hero').onclick=()=>{$('hero').classList.add('open');song.play()};
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>$(b.dataset.go).scrollIntoView({behavior:'smooth'}));
 const song=new Audio('Music.mp3');song.loop=true;
 $('music').onclick=()=>song.paused?song.play():song.pause();

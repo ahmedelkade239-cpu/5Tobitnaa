@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دعوة خطوبة</title>
+<meta name="claude:search" content="دعوة خطوبة إلكترونية بالعربي: بوابة تتفتح على حديقة، آية قرآنية، تقويم وعد تنازلي، مكان الحفل، وتأكيد الحضور على واتساب. Digital engagement invitation.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Tajawal:wght@400;700&family=Amiri&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;--bg:#ece8ea;--card:#fbf9f8;--ink:#362f36;--mute:#857a84;--gold:#a8853f;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1d1a1e;--card:#2a252b;--ink:#f1ebee;--mute:#b3a7b0;--gold:#d5b36d}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#1d1a1e;--card:#2a252b;--ink:#f1ebee;--mute:#b3a7b0;--gold:#d5b36d}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Tajawal,sans-serif;text-align:center}
+main{max-width:440px;margin:auto;padding-bottom:90px}
+.hero{height:640px;position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,#fff6dc,#d9bfa0 30%,#6d6570 70%,#3d3944);color:#fff;perspective:900px;cursor:pointer}
+.door{position:absolute;top:150px;bottom:40px;width:38%;background:repeating-linear-gradient(90deg,#4a3b36 0 22px,#56453e 22px 44px);border:6px solid #b39a78;transition:transform 2.2s ease;z-index:2}
+.door.r{right:12%;transform-origin:right;border-radius:0 140px 0 0}
+.door.l{left:12%;transform-origin:left;border-radius:140px 0 0 0}
+.open .door.r{transform:rotateY(78deg)}.open .door.l{transform:rotateY(-78deg)}
+.top{position:relative;padding-top:40px;z-index:3;text-shadow:0 1px 6px #0009}
+.top h1{font:700 2.2rem 'Aref Ruqaa',serif}
+.names{position:absolute;top:290px;width:100%;z-index:1;font:700 3.4rem/1.35 'Aref Ruqaa',serif;color:#6b4d28;opacity:0;transition:opacity 1.5s 1.2s}
+.open .names{opacity:1}
+.hint{position:absolute;bottom:65px;width:100%;z-index:4;text-shadow:0 1px 4px #000}
+.open .hint{display:none}
+.fl{position:absolute;border-radius:50%;z-index:3;background:radial-gradient(circle,#d8bd73 0 12%,#fff 20%,#e9e1e6 70%,#c9bdc8)}
+section{background:var(--card);margin:22px 16px;padding:30px 18px;border-radius:30px;box-shadow:0 8px 24px #0001}
+h2{font:700 1.7rem 'Aref Ruqaa',serif;margin-bottom:14px}
+.ayah{font:1.45rem/2.3 Amiri,serif}
+small,.m{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:14px 0;font-size:.9rem}
+.grid span{padding:6px 0}.grid .d{border:2px solid var(--gold);border-radius:50%;font-weight:700}
+.count{display:flex;justify-content:center;gap:10px}
+.count div{width:68px;padding:12px 0;border-radius:40px;background:var(--bg)}
+.count b{display:block;font-size:1.5rem}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.photos div{aspect-ratio:3/4;border:6px solid #fff;background:linear-gradient(160deg,#cfc5cc,#9d929f);display:grid;place-items:center;font-size:2.4rem;color:#fff;box-shadow:0 4px 10px #0002}
+.btn{display:block;width:100%;margin-top:12px;padding:14px;border:0;border-radius:40px;background:var(--ink);color:var(--card);font:700 1rem Tajawal,sans-serif;text-decoration:none;cursor:pointer}
+.btn.g{background:var(--gold);color:var(--card)}
+input,select,textarea{width:100%;margin-top:10px;padding:12px;border-radius:14px;border:1px solid #8885;background:var(--bg);color:var(--ink);font:1rem Tajawal,sans-serif}
+nav{position:fixed;bottom:0;left:0;right:0;max-width:440px;margin:auto;display:flex;background:var(--card);border-radius:26px 26px 0 0;box-shadow:0 -4px 18px #0002;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));z-index:9}
+nav button{flex:1;background:none;border:0;color:var(--ink);font:.8rem Tajawal,sans-serif;padding:6px;cursor:pointer}
+</style>
+</head>
+<body>
+<main>
+<div class="hero" id="hero">
+ <div class="top"><h1>دعوة خطوبة</h1><p id="when"></p></div>
+ <div class="names" id="names"></div>
+ <div class="door r"></div><div class="door l"></div>
+ <div class="hint">اضغط لفتح الدعوة ✨</div>
+</div>
+<section>
+ <p class="ayah">﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ ﴾</p>
+ <small>سورة الروم: ٢١</small>
+ <p style="margin-top:18px">يشرفنا حضوركم لمشاركتنا فرحة خطوبتنا</p>
+</section>
+<section id="date"><h2 id="month"></h2><div class="grid" id="cal"></div><p id="full"></p><button class="btn g" id="save">احفظ الموعد 📅</button></section>
+<section><h2>العد التنازلي</h2><div class="count" id="count"></div></section>
+<section id="gallery"><h2>أجمل لحظاتنا</h2><div class="photos"><div>💍</div><div>🌸</div></div></section>
+<section id="venue"><h2>مكان الحفل</h2><p id="place"></p><a class="btn g" id="map" target="_blank" rel="noopener">افتح خرائط جوجل 📍</a></section>
+<section id="rsvp"><h2>تأكيد الحضور</h2>
+ <input id="who" placeholder="اسمك أو اسم العيلة">
+ <select id="att"><option>هحضر إن شاء الله</option><option>للأسف مش هقدر أحضر</option></select>
+ <select id="num"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+ <textarea id="wish" rows="3" placeholder="اكتب تهنئتك للعروسين"></textarea>
+ <button class="btn" id="send">ابعت على واتساب</button>
+</section>
+</main>
+<nav>
+ <button data-go="date">📅<br>الموعد</button><button data-go="venue">📍<br>المكان</button><button data-go="gallery">📷<br>الصور</button><button id="music">🎵<br>موسيقى</button><button data-go="rsvp">✉️<br>الحضور</button>
+</nav>
+<script>
+// ===== عدّل البيانات من هنا =====
+const INFO={groom:"AHMED",bride:"MARIAM",date:"2027-02-01T19:00",place:"قاعة الأفراح، كوم أمبو، أسوان",mapQuery:"كوم أمبو أسوان",whatsapp:""};
+// whatsapp: الرقم بكود الدولة من غير + (مثال 2010xxxxxxxx)
+const $=id=>document.getElementById(id),D=new Date(INFO.date),f=o=>D.toLocaleDateString('ar-EG',o),n=x=>x.toLocaleString('ar-EG',{useGrouping:false});
+const time=D.toLocaleTimeString('ar-EG',{hour:'numeric',minute:'2-digit'});
+$('names').innerHTML='';[INFO.groom,'&',INFO.bride].forEach(t=>{const d=document.createElement('div');d.textContent=t;$('names').append(d)});
+$('when').textContent=f({day:'numeric',month:'long',year:'numeric'})+' • '+time;
+$('month').textContent=f({month:'long',year:'numeric'});
+$('full').textContent=f({weekday:'long',day:'numeric',month:'long'})+' الساعة '+time;
+$('place').textContent=INFO.place;
+$('map').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(INFO.mapQuery);
+let c=['الاحد','الاثنين','الثلاثاء','الاربعاء','الخميس','الجمعه','سبت'].map(x=>`<span class="m">${x}</span>`).join('')+'<span></span>'.repeat(new Date(D.getFullYear(),D.getMonth(),1).getDay());
+for(let i=1;i<=new Date(D.getFullYear(),D.getMonth()+1,0).getDate();i++)c+=`<span class="${i==D.getDate()?'d':''}">${n(i)}</span>`;
+$('cal').innerHTML=c;
+function tick(){let s=Math.max(0,(D-Date.now())/1000|0);$('count').innerHTML=[[s/86400,'يوم'],[s/3600%24,'ساعة'],[s/60%60,'دقيقة'],[s%60,'ثانية']].map(([v,l])=>`<div><b>${n(Math.floor(v))}</b>${l}</div>`).join('')}
+tick();setInterval(tick,1000);
+for(let i=0;i<70;i++){const e=document.createElement('i'),s=20+Math.random()*34,side=i%2?'left':'right';e.className='fl';e.style.cssText=`width:${s}px;height:${s}px;${side}:${Math.random()*16-4}%;bottom:${Math.random()**2*75-3}%`;$('hero').append(e)}
+$('hero').onclick=()=>$('hero').classList.add('open');
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>$(b.dataset.go).scrollIntoView({behavior:'smooth'}));
+const song=new Audio('music.mp3');song.loop=true;
+$('music').onclick=()=>song.paused?song.play():song.pause();
+$('send').onclick=()=>{const msg=`تأكيد حضور خطوبة ${INFO.groom} و${INFO.bride}\nالاسم: ${$('who').value}\n${$('att').value}\nالعدد: ${$('num').value}\n${$('wish').value}`;window.open('https://wa.me/'+INFO.whatsapp+'?text='+encodeURIComponent(msg),'_blank')};
+$('save').onclick=()=>{const p=x=>x.toISOString().replace(/[-:]|\.\d{3}/g,'');window.open('https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent('خطوبة '+INFO.groom+' و'+INFO.bride)+'&dates='+p(D)+'/'+p(new Date(+D+108e5))+'&location='+encodeURIComponent(INFO.place),'_blank')};
+</script>
+</body>
+</html>
